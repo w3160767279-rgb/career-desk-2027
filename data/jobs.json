@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-27T02:36:41.361Z",
+    "updatedAt": "2026-12-28T02:53:12.284Z",
     "edition": "2027届秋招",
     "notice": "网申日期和薪资以单位最新招聘公告为准",
     "linkHealth": {
@@ -8,229 +8,229 @@
         "id": "huawei-soft",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:29.791Z"
+        "checkedAt": "2026-12-28T02:52:08.487Z"
       },
       "tencent-dev": {
         "id": "tencent-dev",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:30.734Z"
+        "checkedAt": "2026-12-28T02:52:08.868Z"
       },
       "alibaba-algo": {
         "id": "alibaba-algo",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:32.248Z"
+        "checkedAt": "2026-12-28T02:52:10.919Z"
       },
       "bytedance-data": {
         "id": "bytedance-data",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:34.118Z"
+        "checkedAt": "2026-12-28T02:52:12.851Z"
       },
       "meituan-product": {
         "id": "meituan-product",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:35.844Z"
+        "checkedAt": "2026-12-28T02:52:14.637Z"
       },
       "jd-supply": {
         "id": "jd-supply",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:37.296Z"
+        "checkedAt": "2026-12-28T02:52:16.191Z"
       },
       "baidu-ai": {
         "id": "baidu-ai",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:38.645Z"
+        "checkedAt": "2026-12-28T02:52:17.336Z"
       },
       "xiaomi-hardware": {
         "id": "xiaomi-hardware",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:39.772Z"
+        "checkedAt": "2026-12-28T02:52:18.575Z"
       },
       "netease-game": {
         "id": "netease-game",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:41.269Z"
+        "checkedAt": "2026-12-28T02:52:19.886Z"
       },
       "cmb-fintech": {
         "id": "cmb-fintech",
-        "ok": false,
-        "status": "ETIMEDOUT",
-        "checkedAt": "2026-12-27T02:35:42.147Z"
+        "ok": true,
+        "status": 200,
+        "checkedAt": "2026-12-28T02:52:21.101Z"
       },
       "icbc-tech": {
         "id": "icbc-tech",
         "ok": false,
         "status": "ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED",
-        "checkedAt": "2026-12-27T02:35:45.139Z"
+        "checkedAt": "2026-12-28T02:52:24.158Z"
       },
       "boc-manager": {
         "id": "boc-manager",
-        "ok": false,
-        "status": "ETIMEDOUT",
-        "checkedAt": "2026-12-27T02:35:46.169Z"
+        "ok": true,
+        "status": 200,
+        "checkedAt": "2026-12-28T02:52:25.970Z"
       },
       "cmcc-cloud": {
         "id": "cmcc-cloud",
-        "ok": false,
-        "status": "ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED",
-        "checkedAt": "2026-12-27T02:35:48.035Z"
+        "ok": true,
+        "status": 403,
+        "checkedAt": "2026-12-28T02:52:27.753Z"
       },
       "telecom-network": {
         "id": "telecom-network",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:35:51.782Z"
+        "checkedAt": "2026-12-28T02:52:30.021Z"
       },
       "unicom-data": {
         "id": "unicom-data",
-        "ok": true,
-        "status": 200,
-        "checkedAt": "2026-12-27T02:35:54.829Z"
+        "ok": false,
+        "status": "ECONNRESET",
+        "checkedAt": "2026-12-28T02:52:32.566Z"
       },
       "stategrid-elec": {
         "id": "stategrid-elec",
         "ok": false,
         "status": "ETIMEDOUT",
-        "checkedAt": "2026-12-27T02:35:56.408Z"
+        "checkedAt": "2026-12-28T02:52:35.979Z"
       },
       "crrc-control": {
         "id": "crrc-control",
         "ok": true,
         "status": 403,
-        "checkedAt": "2026-12-27T02:35:58.672Z"
+        "checkedAt": "2026-12-28T02:52:38.411Z"
       },
       "byd-vehicle": {
         "id": "byd-vehicle",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:03.006Z"
+        "checkedAt": "2026-12-28T02:52:42.361Z"
       },
       "nio-software": {
         "id": "nio-software",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:03.997Z"
+        "checkedAt": "2026-12-28T02:52:43.052Z"
       },
       "pdd-operation": {
         "id": "pdd-operation",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:04.756Z"
+        "checkedAt": "2026-12-28T02:52:43.759Z"
       },
       "csg-grid": {
         "id": "csg-grid",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:05.879Z"
+        "checkedAt": "2026-12-28T02:52:44.786Z"
       },
       "csair-flight": {
         "id": "csair-flight",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:07.146Z"
+        "checkedAt": "2026-12-28T02:52:45.914Z"
       },
       "cnooc-shenzhen": {
         "id": "cnooc-shenzhen",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:07.700Z"
+        "checkedAt": "2026-12-28T02:52:46.296Z"
       },
       "crpower-sz": {
         "id": "crpower-sz",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:08.226Z"
+        "checkedAt": "2026-12-28T02:52:46.832Z"
       },
       "cmg-sz": {
         "id": "cmg-sz",
         "ok": true,
         "status": 403,
-        "checkedAt": "2026-12-27T02:36:14.413Z"
+        "checkedAt": "2026-12-28T02:52:48.174Z"
       },
       "gzmetro": {
         "id": "gzmetro",
         "ok": false,
         "status": "ETIMEDOUT",
-        "checkedAt": "2026-12-27T02:36:15.041Z"
+        "checkedAt": "2026-12-28T02:52:48.750Z"
       },
       "szmetro": {
         "id": "szmetro",
         "ok": true,
         "status": 403,
-        "checkedAt": "2026-12-27T02:36:16.223Z"
+        "checkedAt": "2026-12-28T02:52:49.767Z"
       },
       "gac-rd": {
         "id": "gac-rd",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:19.591Z"
+        "checkedAt": "2026-12-28T02:52:53.232Z"
       },
       "szinvest": {
         "id": "szinvest",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:19.681Z"
+        "checkedAt": "2026-12-28T02:52:53.448Z"
       },
       "cetcsz": {
         "id": "cetcsz",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:23.365Z"
+        "checkedAt": "2026-12-28T02:52:56.209Z"
       },
       "gd-grid": {
         "id": "gd-grid",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:24.560Z"
+        "checkedAt": "2026-12-28T02:52:57.006Z"
       },
       "sz-power": {
         "id": "sz-power",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:25.540Z"
+        "checkedAt": "2026-12-28T02:52:57.841Z"
       },
       "cmg-port": {
         "id": "cmg-port",
         "ok": false,
         "status": 404,
-        "checkedAt": "2026-12-27T02:36:27.390Z"
+        "checkedAt": "2026-12-28T02:52:59.241Z"
       },
       "cmhk-securities": {
         "id": "cmhk-securities",
-        "ok": true,
-        "status": 200,
-        "checkedAt": "2026-12-27T02:36:30.391Z"
+        "ok": false,
+        "status": "ETIMEDOUT",
+        "checkedAt": "2026-12-28T02:53:06.116Z"
       },
       "cr-land-sz": {
         "id": "cr-land-sz",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:31.253Z"
+        "checkedAt": "2026-12-28T02:53:07.060Z"
       },
       "ctyun-gd": {
         "id": "ctyun-gd",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:34.801Z"
+        "checkedAt": "2026-12-28T02:53:08.687Z"
       },
       "cetc-gd": {
         "id": "cetc-gd",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:36.737Z"
+        "checkedAt": "2026-12-28T02:53:10.486Z"
       },
       "gac-aion": {
         "id": "gac-aion",
         "ok": true,
         "status": 200,
-        "checkedAt": "2026-12-27T02:36:41.361Z"
+        "checkedAt": "2026-12-28T02:53:12.284Z"
       }
     }
   },
